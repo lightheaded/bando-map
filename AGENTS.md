@@ -62,7 +62,7 @@ Before writing any value into this repository, ask where it came from:
 
 When a fact of the second kind is genuinely needed to explain something, write the shape
 and drop the value: "an alert from the account-wide budget is not a statement about this
-project" says everything the reader needs, and "$27.92" adds nothing but exposure.
+project" says everything the reader needs, and the account total adds nothing but exposure.
 
 **Noticing is not enough.** Flagging a value in chat and committing it anyway is the same
 outcome as not noticing. The default is to leave it out and ask.
@@ -111,8 +111,8 @@ as the board, an issue never is.
 
 ## Project conventions
 
-- GitHub account: **`lightheaded`** — always, for this repo (`gh auth switch -u lightheaded`
-  if another account is active). Git identity:
+- GitHub account: **`lightheaded`** — always, for this repo (`gh` picks the account; name
+  the repo with `-R`). Git identity:
   `lightheaded <3413870+lightheaded@users.noreply.github.com>` — the alias name, for
   every commit and every machine.
 - **Every commit must be signed; never push unsigned commits.** Two signing keys are
